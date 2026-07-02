@@ -13,6 +13,14 @@ int main (void){
     cout << "Make a selection: Scissor (0), Rock (1), Paper (2)" << endl;
     cin >> user_input;
 
+    if (user_input > 2){
+        comp_value = -1;
+        cout << "Enter an input within the range!" << endl;
+    } else if (user_input < 0) {
+        comp_value = 10;
+        cout << "Enter an input within the range!" << endl;
+    }
+
     switch (comp_value){
         case 0:
             cout << "Computer is scissor. ";
